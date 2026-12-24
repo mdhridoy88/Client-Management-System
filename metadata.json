@@ -1,0 +1,6 @@
+{
+  "name": "ClientPro",
+  "description": "A complete Client Management System for managing clients, projects, budgets, and invoices in Bangladeshi Taka (৳) with LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
